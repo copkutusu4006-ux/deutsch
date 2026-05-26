@@ -1,0 +1,249 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f4f7f5;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1e1e1e;
+  min-height: 100vh;
+}
+
+#app-container {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.screen {
+  display: none;
+}
+
+.screen.active {
+  display: block;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 30px;
+  line-height: 1.5;
+}
+
+/* ANA MENÜ BUTONLARI */
+
+.menu-btn {
+  width: 100%;
+  padding: 18px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 18px;
+  background: #5fb878;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.menu-btn:hover {
+  background: #4da868;
+  transform: scale(1.01);
+}
+
+/* GERİ BUTONU */
+
+.back-btn {
+  border: none;
+  background: transparent;
+  color: #5fb878;
+  font-size: 16px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+/* KAPITEL GRID */
+
+.chapter-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.chapter-btn {
+  padding: 20px;
+  border: none;
+  border-radius: 18px;
+  background: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: 0.2s;
+}
+
+.chapter-btn:hover {
+  transform: translateY(-2px);
+}
+
+.chapter-btn.locked {
+  background: #dcdcdc;
+  color: #888;
+  cursor: not-allowed;
+}
+
+/* EXERCISE */
+
+.top-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  font-weight: bold;
+  color: #555;
+}
+
+.exercise-card {
+  background: white;
+  border-radius: 22px;
+  padding: 25px;
+  min-height: 220px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+}
+
+/* WORD BUTTONS */
+
+.word-bank {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.word-btn {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 14px;
+  background: #eef4ef;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.word-btn:hover {
+  background: #dcecdf;
+}
+
+.answer-area {
+  min-height: 60px;
+  border: 2px dashed #cfcfcf;
+  border-radius: 16px;
+  padding: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* ALT BUTONLAR */
+
+.main-action-btn {
+  width: 100%;
+  padding: 18px;
+  border: none;
+  border-radius: 18px;
+  background: #5fb878;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.main-action-btn:hover {
+  background: #4da868;
+}
+
+.secondary-btn {
+  width: 100%;
+  padding: 18px;
+  border: none;
+  border-radius: 18px;
+  background: #1f1f1f;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+
+/* FEEDBACK */
+
+.feedback {
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.feedback.correct {
+  color: #2e9e52;
+}
+
+.feedback.wrong {
+  color: #d64545;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 28px;
+  }
+
+  .menu-btn,
+  .main-action-btn,
+  .secondary-btn {
+    font-size: 16px;
+  }
+}
+
+.dialogue-container { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; }
+.msg { padding: 12px; border-radius: 12px; max-width: 80%; }
+.msg.system { background: #e0e0e0; align-self: flex-start; }
+.msg.user { background: #5fb878; color: white; align-self: flex-end; }
+.options-container { display: flex; flex-direction: column; gap: 10px; }
+.option-btn { padding: 14px; border-radius: 12px; border: 1px solid #ddd; background: white; cursor: pointer; transition: 0.2s; }
+.option-btn:hover { background: #f0f0f0; }
+
+/* Buchstabieren Arayüzü */
+#play-sound-btn {
+    width: 100%;
+    padding: 20px;
+    font-size: 20px;
+    background-color: #5fb878;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+#spelling-input {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    border: 2px solid #ddd;
+    border-radius: 12px;
+    box-sizing: border-box; /* Önemli: Inputun dışarı taşmasını engeller */
+}

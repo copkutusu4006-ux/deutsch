@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deutsch A1 Trainer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="app-container">
+
+    <!-- ANA SAYFA -->
+    <section id="home-screen" class="screen active">
+      <h1>Deutsch A1 Trainer</h1>
+      <p class="subtitle">Bugün ne çalışmak istiyorsun?</p>
+
+      <button class="menu-btn" data-mode="sentenceBuilder">
+        Cümle Kurma
+      </button>
+
+      <button class="menu-btn" data-mode="grammarTransformer">
+        Grammar Transformer
+      </button>
+
+      <button class="menu-btn" data-mode="miniDialogue">
+        Mini Diyalog
+      </button>
+
+      <button class="menu-btn" data-mode="buchstabieren">
+        Buchstabieren
+      </button>
+    </section>
+
+    <!-- KAPITEL SEÇME SAYFASI -->
+    <section id="chapter-screen" class="screen">
+      <button class="back-btn" id="back-to-home">← Geri</button>
+      <h1 id="chapter-title">Kapitel Seç</h1>
+      <p class="subtitle">Çalışmak istediğin bölümü seç.</p>
+
+      <div id="chapter-buttons" class="chapter-grid"></div>
+    </section>
+
+    <!-- ALIŞTIRMA SAYFASI -->
+    <section id="exercise-screen" class="screen">
+      <button class="back-btn" id="back-to-chapters">← Geri</button>
+
+      <div class="top-info">
+        <span id="exercise-mode-label">Cümle Kurma</span>
+        <span id="question-counter">1 / 10</span>
+      </div>
+
+      <div id="exercise-card" class="exercise-card">
+        <!-- Sorular buraya gelecek -->
+      </div>
+
+      <div id="feedback" class="feedback"></div>
+
+      <button id="check-btn" class="main-action-btn">
+        Kontrol Et
+      </button>
+
+      <button id="next-btn" class="secondary-btn hidden">
+        Sonraki
+      </button>
+    </section>
+
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
